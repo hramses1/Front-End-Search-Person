@@ -209,8 +209,8 @@ router.afterEach((to) => {
   }
 
   fijarEtiqueta('meta[property="og:title"]', 'content', document.title)
-  fijarEtiqueta('link[rel="canonical"]', 'href', `https://devzio.site${to.path}`)
-  fijarEtiqueta('meta[property="og:url"]', 'content', `https://devzio.site${to.path}`)
+  fijarEtiqueta('link[rel="canonical"]', 'href', `https://consulta.devzio.site${to.path}`)
+  fijarEtiqueta('meta[property="og:url"]', 'content', `https://consulta.devzio.site${to.path}`)
 
   // Las rutas con sesion no deben indexarse
   const robots = document.head.querySelector('meta[name="robots"]')

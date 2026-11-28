@@ -37,7 +37,7 @@ export const useDatosEstructurados = (construir: () => object | object[] | null)
 
 /** Migas de pan. El primer nivel siempre es la portada. */
 export const migas = (ruta: string, nombre: string, intermedio?: { nombre: string; ruta: string }) => {
-  const base = 'https://devzio.site';
+  const base = 'https://consulta.devzio.site';
   const items = [{ '@type': 'ListItem', position: 1, name: 'Inicio', item: `${base}/` }];
   if (intermedio) {
     items.push({ '@type': 'ListItem', position: 2, name: intermedio.nombre, item: `${base}${intermedio.ruta}` });

@@ -14,7 +14,7 @@ import { dirname, resolve } from 'node:path';
 
 const aqui = dirname(fileURLToPath(import.meta.url));
 const raiz = resolve(aqui, '..');
-const DOMINIO = 'https://devzio.site';
+const DOMINIO = 'https://consulta.devzio.site';
 
 /*
  * Los slugs se leen del propio catálogo en vez de duplicarlos aquí. Es un
