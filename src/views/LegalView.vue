@@ -445,8 +445,8 @@ const pintarMigas = () => {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://devzio.site/' },
-      { '@type': 'ListItem', position: 2, name: doc.value.titulo, item: `https://devzio.site${route.path}` }
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://consulta.devzio.site/' },
+      { '@type': 'ListItem', position: 2, name: doc.value.titulo, item: `https://consulta.devzio.site${route.path}` }
     ]
   };
   if (!scriptMigas) {

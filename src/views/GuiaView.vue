@@ -177,9 +177,9 @@ const { pintar } = useDatosEstructurados(() => {
       description: guia.value.descripcion,
       inLanguage: 'es-EC',
       articleSection: guia.value.categoria,
-      author: { '@type': 'Organization', name: 'Devzio', url: 'https://devzio.site' },
-      publisher: { '@type': 'Organization', name: 'Devzio', url: 'https://devzio.site' },
-      mainEntityOfPage: `https://devzio.site/guias/${guia.value.slug}`
+      author: { '@type': 'Organization', name: 'Devzio', url: 'https://consulta.devzio.site' },
+      publisher: { '@type': 'Organization', name: 'Devzio', url: 'https://consulta.devzio.site' },
+      mainEntityOfPage: `https://consulta.devzio.site/guias/${guia.value.slug}`
     }
   ];
 });
